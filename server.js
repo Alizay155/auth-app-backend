@@ -77,6 +77,7 @@ const profileRoutes = require("./routes/profile");
 // Baaki code ke baad, app.use se profile routes lagayen:
 app.use(profileRoutes);
 
+app.get("/", res.send("Server is running"))
 
 
 app.listen(process.env.PORT, () => console.log(`http://localhost${process.env.PORT}`));
